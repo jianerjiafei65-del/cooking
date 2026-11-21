@@ -5,7 +5,7 @@
  */
 window.SAMPLE_RECIPES = [
   {
-    id: "sample_nikujaga", category: "main", emoji: "🥔", photo: "images/nikujaga.jpg",
+    id: "sample_nikujaga", category: "main", emoji: "🥔", photo: "images/nikujaga-photo.jpg",
     name: "肉じゃが",
     servings: 2,
     ingredients: [
@@ -95,7 +95,7 @@ window.SAMPLE_RECIPES = [
 
   /* ---------- 和食20品 ---------- */
   {
-    id: "washoku_w01", category: "main", name: "豚の生姜焼き", emoji: "🐖", servings: 2,
+    id: "washoku_w01", category: "main", name: "豚の生姜焼き", emoji: "🐖", photo: "images/shogayaki.jpg", servings: 2,
     ingredients: [
       { name: "豚ロース薄切り肉", amount: 200, unit: "g" },
       { name: "玉ねぎ", amount: 0.5, unit: "個" },
@@ -117,7 +117,7 @@ window.SAMPLE_RECIPES = [
     ]
   },
   {
-    id: "washoku_w02", category: "main", name: "鶏の照り焼き", emoji: "🍗", servings: 2,
+    id: "washoku_w02", category: "main", name: "鶏の照り焼き", emoji: "🍗", photo: "images/teriyaki.jpg", servings: 2,
     ingredients: [
       { name: "鶏もも肉", amount: 1, unit: "枚" },
       { name: "しょうゆ", amount: 2, unit: "大さじ" },
