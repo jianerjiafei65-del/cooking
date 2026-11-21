@@ -208,6 +208,11 @@ fieldset.field { margin: 0; padding: 0; border: 0; min-width: 0; }
 .detail { display: grid; gap: 16px; max-width: 720px; margin: 0 auto; }
 .hero { text-align: center; padding: 12px 0 0; }
 .hero-emoji { font-size: 3.2rem; line-height: 1; }
+.card-photo { padding: 0; object-fit: cover; }
+.hero-photo {
+  display: block; width: 168px; height: 168px; max-width: 100%; margin: 0 auto;
+  border-radius: 24px; object-fit: cover; box-shadow: var(--shadow);
+}
 .hero h2 { margin: 8px 0 0; font-size: 1.5rem; }
 
 .panel {

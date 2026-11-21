@@ -35,6 +35,12 @@
     return sample?.category || guessCategory(r.name);
   }
 
+  // 料理の写真（サンプルの写真は保存済みデータにも適用）
+  function getPhoto(r) {
+    if (r.photo) return r.photo;
+    return SAMPLE_RECIPES.find((x) => x.id === r.id)?.photo || null;
+  }
+
   let currentTab = "all";
   try { currentTab = localStorage.getItem(TAB_KEY) || "all"; } catch (e) { /* noop */ }
 
@@ -265,7 +271,9 @@
       return `
         <li>
           <button class="card" data-id="${escapeHtml(r.id)}">
-            <span class="card-emoji" aria-hidden="true">${r.emoji || guessEmoji(r.name)}</span>
+            ${getPhoto(r)
+              ? `<img class="card-emoji card-photo" src="${escapeHtml(getPhoto(r))}" alt="" loading="lazy">`
+              : `<span class="card-emoji" aria-hidden="true">${r.emoji || guessEmoji(r.name)}</span>`}
             <span class="card-body">
               <p class="card-title">${escapeHtml(r.name)}</p>
               <span class="card-meta">
@@ -333,7 +341,9 @@
         </div>
 
         <div class="hero">
-          <div class="hero-emoji" aria-hidden="true">${r.emoji || guessEmoji(r.name)}</div>
+          ${getPhoto(r)
+            ? `<img class="hero-photo" src="${escapeHtml(getPhoto(r))}" alt="${escapeHtml(r.name)}">`
+            : `<div class="hero-emoji" aria-hidden="true">${r.emoji || guessEmoji(r.name)}</div>`}
           <h2>${escapeHtml(r.name)}</h2>
           <span class="hero-cat">${categoryLabel(getCategory(r))}</span>
         </div>

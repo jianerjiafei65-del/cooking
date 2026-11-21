@@ -5,7 +5,7 @@
  */
 window.SAMPLE_RECIPES = [
   {
-    id: "sample_nikujaga", category: "main", emoji: "🥔",
+    id: "sample_nikujaga", category: "main", emoji: "🥔", photo: "images/nikujaga.jpg",
     name: "肉じゃが",
     servings: 2,
     ingredients: [
