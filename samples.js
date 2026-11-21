@@ -137,7 +137,7 @@ window.SAMPLE_RECIPES = [
     ]
   },
   {
-    id: "washoku_w03", category: "main", name: "さばの味噌煮", emoji: "🐟", servings: 2,
+    id: "washoku_w03", category: "main", name: "さばの味噌煮", emoji: "🐟", photo: "images/saba-misoni.jpg", servings: 2,
     ingredients: [
       { name: "さば", amount: 2, unit: "切れ" },
       { name: "しょうが", amount: 1, unit: "片" },
